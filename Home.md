@@ -14,15 +14,15 @@ Ocelescope is a web framework for creating tools for object-centric process mini
 
 Ocelescope consists of:
 
-- a TypeScript React frontend built with Next.js
-- a Python backend built with FastAPI
+- a TypeScript React frontend built with [Next.js](https://nextjs.org/)
+- a Python backend built with [FastAPI](https://fastapi.tiangolo.com/)
 
 Both parts can be extended with modules:
 
 - frontend modules can add views to the main application
 - backend modules can add new routes
 
-Ocelescope is distributed as Docker images and runs using Docker.
+Ocelescope is distributed as Docker images and runs using [Docker](https://www.docker.com/).
 
 ![Overall architecture](assets/OverallArchitecture.png)
 
@@ -31,4 +31,4 @@ Ocelescope is distributed as Docker images and runs using Docker.
 - Import and export of OCEL
 - Filtering of OCELs
 - Inspection of OCELs
-- Plugins that allow running standalone process mining programs inside the Ocelescope environment. Details on how to implement these are described on the project page.
+- Plugins that allow running standalone process mining programs inside the Ocelescope environment. Details on how to implement these are described on the [project page](https://www.ocelescope.org/plugins/).
