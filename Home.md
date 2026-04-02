@@ -1,5 +1,3 @@
-### Home
-
 Ocelescope is a web framework for creating tools for object-centric process mining. It provides a web application that you can run locally and extend with additional modules.
 
 #### What you can find in this wiki
