@@ -1,6 +1,6 @@
 Ocelescope is a web framework for creating tools for object-centric process mining. It provides a web application that you can run locally and extend with additional modules.
 
-#### What you can find in this wiki
+## What you can find in this wiki
 
 - **Getting Started**: how to run Ocelescope using Docker
 - **Architecture Overview**: how the frontend and backend work together
@@ -8,7 +8,7 @@ Ocelescope is a web framework for creating tools for object-centric process mini
 - **Contribution Guide**: how to work on the codebase and where to implement changes
 - **Troubleshooting**: common issues when running locally
 
-#### High level architecture
+## High level architecture
 
 Ocelescope consists of:
 
@@ -24,7 +24,7 @@ Ocelescope is distributed as Docker images and runs using [Docker](https://www.d
 
 ![Overall architecture](assets/OverallArchitecture.png)
 
-#### Current features
+## Current features
 
 - Import and export of OCEL
 - Filtering of OCELs
