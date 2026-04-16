@@ -65,6 +65,13 @@ uv add ocelescope
 uv add "git+https://github.com/promi4s/ocelescope.git#subdirectory=src/ocelescope"
 ```
 
+**Refresh / update ocelescope:**
+
+```sh
+uv lock --upgrade-package ocelescope
+uv sync
+```
+
 ---
 
 ## Helpful links
