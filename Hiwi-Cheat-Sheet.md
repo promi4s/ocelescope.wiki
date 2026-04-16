@@ -1,61 +1,75 @@
-This is a cheat sheet for non-dev Hiwis.
+# Hiwi Cheat Sheet
 
-To run any of these make sure you have installed:
+Cheat sheet for **non-dev HiWis**. Pick the section you need.
+
+## Prerequisites (install once)
 
 - [git](https://git-scm.com/install)
 - [uv](https://docs.astral.sh/uv/getting-started/installation/)
 - [docker](https://docs.docker.com/get-started/get-docker/)
 
-## Cloning the Repository
+---
 
-Before doing anything you have to clone the repo.
+## Clone the repository (get the code)
 
-```sh
+```bash
 git clone https://github.com/promi4s/ocelescope.git
+cd ocelescope
 ```
 
-If you are not sure if you have the newest version of the project run
+**Update to the newest version (inside the repo folder):**
 
-```sh
+```bash
 git pull
 ```
 
-inside the directory
+---
 
-## Installing the main tool
+## Run the current experimental app locally (Docker)
 
-If you are wanting to install the current published version of the main tool follow the Getting Started Section of the [Project Page](https://www.ocelescope.org/)
+**Start (inside the repo root):**
 
-If you want to look at the current experimental version run the following commands inside the project root.
-
-```sh
+```bash
 git pull
 docker compose up --build -d
 ```
 
-this will run the current state of ocelescope and runs on [http://localhost:3000](http://localhost:3000). To stop the application from running just run
+Open: <http://localhost:3000>
 
-```sh
+**Stop:**
+
+```bash
 docker compose down
 ```
 
-## Installing the library
+---
 
-If you want to install the current to [PyPi](https://pypi.org/project/ocelescope/) published version of the library run to your python project
+## Install the main tool (published / stable)
 
-```sh
+Follow **Getting Started** on the project page:  
+<https://www.ocelescope.org/>
+
+---
+
+## Install the Python library (for your own Python project)
+
+**Stable release (PyPI):**
+
+```bash
 uv add ocelescope
 ```
 
-If you want to install latest state of the ocelescope library
+<https://pypi.org/project/ocelescope/>
 
-```sh
-uv add git+https://github.com/promi4s/ocelescope.git#subdirectory=src/ocelescope
+**Latest state (GitHub, experimental):**
+
+```bash
+uv add "git+https://github.com/promi4s/ocelescope.git#subdirectory=src/ocelescope"
 ```
 
-if you want to want to install the latest template
+---
 
 ## Helpful links
 
-- [Project Page](https://www.ocelescope.org/)
-- [Ocelescope Plugin Template](https://github.com/promi4s/plugin-template)
+- Project page: <https://www.ocelescope.org/>
+- Ocelescope plugin template: <https://github.com/promi4s/plugin-template>
