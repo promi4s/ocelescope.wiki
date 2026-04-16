@@ -57,8 +57,6 @@ Follow **Getting Started** on the project page:
 uv add ocelescope
 ```
 
-<https://pypi.org/project/ocelescope/>
-
 **Latest state (GitHub, experimental):**
 
 ```bash
