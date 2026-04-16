@@ -1,5 +1,3 @@
-# Hiwi Cheat Sheet
-
 Cheat sheet for **non-dev HiWis**. Pick the section you need.
 
 ## Prerequisites (install once)
