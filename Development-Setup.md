@@ -52,24 +52,8 @@ Frontend: <http://localhost:3000>
 
 ---
 
-## Run in development (Docker)
-
-```sh
-pnpm run docker:dev
-```
-
-Frontend: <http://localhost:3000>
-
-Stop containers:
-
-```sh
-pnpm run docker:down
-```
-
----
-
 ## Run in production-like mode (Docker)
 
 ```sh
-pnpm run docker:prod
+pnpm run docker:up
 ```
