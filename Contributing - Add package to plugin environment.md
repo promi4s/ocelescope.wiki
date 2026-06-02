@@ -19,7 +19,7 @@ If you want to add or update a package, use [uv](https://docs.astral.sh/uv/conce
 uv add --package ocelescope --optional plugin <package-name>
 ```
 
-External users should create an issue using the issue template **"Package update"** and provide the package name and the version (or version constraint). Maintainers will then review and implement the update.
+External users should create an issue using the issue template [**"Package update"**](https://github.com/promi4s/ocelescope/issues/new?template=plugin-package-request.yml) and provide the package name and the version (or version constraint). Maintainers will then review and implement the update.
 
 ## Documentation
 
