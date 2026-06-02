@@ -1,4 +1,3 @@
-
 ## For external contributors
 
 Please follow GitHub’s standard “Contributing to a project” workflow (fork → branch → PR):
@@ -13,20 +12,25 @@ Open your PR against: `promi4s/ocelescope:main`
 
 ## Branch naming
 
-Use a short, descriptive branch name in **kebab-case**:
+Use:
 
-`<short-description>`
+`<type>/<short-description>`
 
-Optional (recommended): prefix with an issue number if you have one:
+Types (pick one):
 
-`<issueId>-<short-description>`
+- `fix` — bug fix
+- `feat` — new feature
+- `docs` — documentation
+- `chore` — maintenance/refactor/tooling
+- `ci` — CI/CD changes
 
 Examples:
 
-- `plugin-runner-crash`
-- `add-filter-preset-dropdown`
-- `update-plugin-environment-docs`
-- `231-plugin-runner-crash`
+- `fix/plugin-runner-crash`
+- `feat/add-filter-preset-dropdown`
+- `docs/update-plugin-environment-docs`
+- `chore/refactor-plugin-update-script`
+- `ci/improve-docs-build`
 
 ---
 
