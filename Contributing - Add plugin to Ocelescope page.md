@@ -1,5 +1,5 @@
 Currently the plugins are only listed in the [Getting Started section](https://www.ocelescope.org/#example-plugins) of the documentation.  
-These are generated using MkDocs macros (Material theme) defined in `docs/main.py`.
+These are generated using [MkDocs macros (Material theme)](https://mkdocs-macros-plugin.readthedocs.io/en/latest/) defined in `docs/main.py`.
 
 ## Add a plugin to the documentation
 
